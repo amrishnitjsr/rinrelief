@@ -69,7 +69,6 @@ export function FeedbackSection() {
                 <div className="flex items-center gap-1 text-[#b18a20]">{Array.from({ length: 5 }, (_, index) => <Star key={index} size={15} fill={index < item.rating ? "currentColor" : "none"} />)}</div>
                 <p className="mt-5 text-sm leading-7 text-espresso/70">“{item.message}”</p>
                 <div className="mt-6 border-t border-espresso/10 pt-4 text-sm font-bold text-espresso">{item.name}<span className="font-normal text-espresso/50"> · {item.city}</span></div>
-                /* {item.isDemo && <span className="mt-2 inline-flex rounded-full bg-amber-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-amber-800">Demo feedback</span>} */
               </Card>
             ))}
           </div>
